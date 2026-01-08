@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>WELCOME TO JAVA SCRIPT</h1>
+    <script>
+     let arr = ["red", "green", "yellow", "blue"];
+     arr.push("brown");
+    //   arr.pop("blue");
+     console.log(arr)
+    //  Answer 1
+    const Numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    // const doubledNumbers = Numbers.map (function (Numbers)){
+    //     return num * 2;
+    // }
+    const doubledNumbers = Numbers.map(num=>num*2)
+    console.log(doubledNumbers);
+
+    // Answer 2
+    const scores = [45, 67, 89, 34, 90, 76, 54];
+    // const highScores = scores.filter(Function(score) {
+    //     return score > 60;
+    // });
+    const highScores = scores.filter(score => score > 60);
+    console.log(highScores);
+
+    // Answer 3
+    const score = [45, 67, 89, 34, 90, 76, 54];
+    const totalScore = scores.reduce((acc, score) => acc + score, 0);
+    console.log(totalScore);
+
+    // Answer 4
+    const fruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+    const firstThreeFruits = fruits.slice(0,3);
+    console.log(firstThreeFruits);
+
+
+    // Answer 5
+    const fruit = ['apple', 'banana', 'mango', 'orange', 'pear'];
+    fruit.splice (2, 1, 'grapes');
+    console.log(fruit);
+
+
+    // Answer 6
+    const scoret = [45, 67, 89, 34, 90, 76, 54];
+    const firstHighScore = scoret.find (scoret => scoret>80);
+    console.log(firstHighScore);
+
+
+    // Answer 7
+    const fruitt = ['apple', 'banana', 'mango', 'orange', 'pear'];
+    fruitt.forEach(fruitt => console.log(fruitt.toUpperCase()));
+ 
+
+    // Answer 8
+    const names = ['john', 'jane', 'mark', 'mary']
+    const hasmark = names.includes('mark');
+    console.log(hasmark)
+
+    // Answer 9
+    const numbers = [45, 67, 89, 34, 90, 76, 54];
+    const sortedNumbers = numbers.sort((a, b) => a-b);
+    console.log(sortedNumbers);
+
+    // Answer 10
+    const Colors1 =  ['red', 'blue',];
+    const Colors2 =  ['green', 'yellow',];
+    const allColors = Colors1.concat(Colors2);
+    console.log(allColors);
+    function describeFruit (fruit){
+        if (fruit === 'Apple'){
+            console.log ('Apple is red');
+        } else if (fruit === 'Banana'){
+            console.log ('Banana is yellow');
+        } else if (fruit === 'Mango'){
+            console.log ('Mango is Green');
+        } else if (fruit === 'Orange') { 
+            console.log ('Orange is Orange');
+        } else {
+            console.log('Uknow fruit')
+        } 
+    }
+
+    describeFruit('Apple')
+    describeFruit('Banana')
+    describeFruit('Mango')
+    describeFruit('Orange')
+    describeFruit('Uknow fruit')
+</script>
+</body>
+</html>
